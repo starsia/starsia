@@ -3,7 +3,9 @@ I'm a software engineer specialising in full-stack development, database systems
 
 More recently, I gained my AWS Certified Cloud Practictioner Certification ☁️🆒 It has given me a new appreciation for the operations side of things. All those networking classes in OpenFlow and bash scripting in Operating Systems class are falling into place.
 
-In my free time, I am sharpening my Linux skills and playing around with my own Virtual Private Server. I have recently been exploring virtualisation, including installing ESXI using VSphere, creating VLANs, and learning about DB full backups and snapshots with MySQL. I am also studying Postgresql deeply, with a focus on performance tuning and a complete grasp on complex queries. 
+In my free time, I am sharpening my Linux skills and playing around with my own Virtual Private Server. I have recently been exploring virtualisation, including installing ESXI using VSphere, creating VLANs, and learning about DB full backups and snapshots with MySQL. I am also studying Postgresql deeply, with a focus on performance tuning and a strong grasp on complex queries. 
+
+I am currently building projects in Django, with a focus on streaming and microservice architecture. 
 
 ### Tooling and skills
 <a href='https://react.dev/'><img src='https://img.shields.io/badge/React-grey?style=for-the-badge&logo=react' /></a>
