@@ -1,11 +1,13 @@
 ## About Me <img src='https://ezgif.com/images/loadcat.gif' width=25 alt='cat-typing'/>
-I'm a software engineer passionate about backend development, database systems and data engineering. I have an interest in learning not just the layer I work in, but the layer under it. 
+I'm a software engineer passionate about backend development, database systems and data engineering.
 
-Currently, I am exploring what infrastructure and the cloud is all about, the layer that runs under mine. From Terraform to CI/CD pipelines, for instance how IAM roles can be assigned to runners, to how infrastructure is defended in layers from internal and external threats with network policies and firewalls. 
+In my free time, I am actively sharpening my Golang and concurrency skills by building CLI tools for Terraform infrastructure actions with goroutines. I am also studying Postgresql deeply, with a focus on performance tuning and concurrency control to support high loads. In my previous workplaces, I have built interactive full-stack applications with React, Next and Supabase, building LLM-driven workflows including image generation and retrieval with similarity search and owning the database design to full deployment for the image store.  
 
-In my free time, I am sharpening my Golang and concurrency skills by building CLI tools for Terraform infrastructure actions with goroutines. I am also studying Postgresql deeply, with a focus on performance tuning and concurrency control to support high loads. I've also spent time understanding Linux deeply, where everything is deployed on, by using AlmaLinux to configure firewall rules, policies on SELinux and how storage is managed. I strongly believe knowing more and seeking it proactively never hurts, especially when it comes to safe application deployment.
+I have an interest in learning not just the layer I work in, but the layer under it. 
 
-I have recently been exploring virtualisation, including ESXI using VSphere, creating VLANs with puTTY, and learning about DB full backups and snapshots with MySQL. 
+Currently, I am exploring what infrastructure and the cloud is all about, the layer that runs under mine. From Terraform to CI/CD pipelines, for instance how IAM roles can be assigned to runners, to how infrastructure is defended in layers from internal and external threats with network policies and firewalls. I've also spent time understanding Linux, where everything today is deployed on, by using AlmaLinux and also my Pi to configure firewall rules, policies on SELinux and learn how storage is managed. I strongly believe knowing more and seeking it proactively never hurts, especially when it comes to safe application deployment.
+
+In terms of bare-metal and on-premise work, I have some exposure to virtualisation, including ESXI using VSphere, creating VLANs with puTTY, and learning about DB full backups and snapshots with MySQL. 
 
 ### Tooling and skills
 <a href='https://react.dev/'><img src='https://img.shields.io/badge/React-grey?style=for-the-badge&logo=react' /></a>
