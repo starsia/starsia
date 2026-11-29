@@ -1,4 +1,4 @@
-## Hi! I'm Zhong Qing/>
+## Hi! I'm Zhong Qing
 I'm a Computer Science graduate at the National University of Singapore. I am passionate about backend software development, databases and Geographic Information Systems.
 
 🔗 Website: zhongqingsia.com
