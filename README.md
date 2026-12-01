@@ -1,5 +1,5 @@
-## Hi! I'm Zhong Qing
-I'm a Computer Science graduate at the National University of Singapore. I am passionate about backend software development, databases and Geographic Information Systems.
+## Hi! I'm Zhong Qing 💻😃👍🪴
+I'm a Computer Science graduate from the National University of Singapore. I enjoy backend and full-stack software development, and I'm interested in databases (concurrency and performance tuning is cool!!) and Geographic Information Systems (maps are just so useful). 
 
 🔗 Website: zhongqingsia.com
 
